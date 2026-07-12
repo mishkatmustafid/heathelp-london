@@ -1,0 +1,11 @@
+{
+  "name": "heathelp-london",
+  "private": true,
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev:admin": "pnpm --filter @heathelp/admin dev",
+    "dev:mobile": "pnpm --filter @heathelp/mobile dev",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  }
+}

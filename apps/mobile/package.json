@@ -1,0 +1,32 @@
+{
+  "name": "@heathelp/mobile",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "dev": "expo start",
+    "lint": "expo lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "5.4.0",
+    "@supabase/supabase-js": "2.110.2",
+    "expo": "57.0.4",
+    "expo-router": "57.0.4",
+    "expo-status-bar": "57.0.0",
+    "nativewind": "4.2.6",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-hook-form": "7.81.0",
+    "react-native": "0.86.0",
+    "react-native-safe-area-context": "5.8.0",
+    "react-native-screens": "4.26.0",
+    "react-native-web": "0.21.2",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "babel-preset-expo": "57.0.2",
+    "tailwindcss": "4.3.2",
+    "typescript": "5.9.3"
+  }
+}

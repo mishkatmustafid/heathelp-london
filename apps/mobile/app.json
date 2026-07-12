@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "HeatHelp London",
+    "slug": "heathelp-london",
+    "scheme": "heathelp",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
