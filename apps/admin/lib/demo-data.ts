@@ -1,0 +1,91 @@
+export const statusOrder = ["pending_review", "approved", "assigned", "completed", "rejected"] as const;
+
+export const requestStatuses = [
+  "pending_review",
+  "approved",
+  "assigned",
+  "accepted",
+  "on_the_way_to_pickup",
+  "picked_up",
+  "on_the_way_to_customer",
+  "delivered",
+  "completed",
+  "cancelled",
+  "rejected",
+  "issue_reported"
+] as const;
+
+export const demoRequests = [
+  {
+    id: "req-001",
+    trackingCode: "HTL-DEMO-001",
+    customerName: "Demo customer",
+    customerPhone: "07XXX XXX111",
+    requestType: "cooling_supplies",
+    pickupLocation: "Tesco Express, Plaistow",
+    dropoffLocation: "E13 customer address",
+    postcode: "E13",
+    itemList: "2x water, 1x ice bag, 1x desk fan",
+    preferredTimeWindow: "After 18:00",
+    customerNotes: "Doorstep only.",
+    riskLevel: "low",
+    status: "assigned",
+    runnerName: "Runner demo",
+    createdAt: "2026-07-12T08:00:00.000Z",
+    updatedAt: "2026-07-12T08:30:00.000Z"
+  },
+  {
+    id: "req-002",
+    trackingCode: "HTL-DEMO-002",
+    customerName: "Office customer",
+    customerPhone: "07XXX XXX222",
+    requestType: "parcel_dropoff",
+    pickupLocation: "Whitechapel office",
+    dropoffLocation: "Bethnal Green Post Office",
+    postcode: "E1",
+    itemList: "1 return parcel",
+    preferredTimeWindow: "14:00-16:00",
+    customerNotes: "Label already attached.",
+    riskLevel: "low",
+    status: "pending_review",
+    runnerName: null,
+    createdAt: "2026-07-12T09:00:00.000Z",
+    updatedAt: "2026-07-12T09:00:00.000Z"
+  },
+  {
+    id: "req-003",
+    trackingCode: "HTL-DEMO-003",
+    customerName: "Student customer",
+    customerPhone: "07XXX XXX333",
+    requestType: "grocery_pickup",
+    pickupLocation: "Stepney Green corner shop",
+    dropoffLocation: "Mile End student hall",
+    postcode: "E1",
+    itemList: "water, crisps, fruit",
+    preferredTimeWindow: "ASAP",
+    customerNotes: "",
+    riskLevel: "low",
+    status: "completed",
+    runnerName: "Runner alpha",
+    createdAt: "2026-07-12T07:30:00.000Z",
+    updatedAt: "2026-07-12T08:10:00.000Z"
+  },
+  {
+    id: "req-004",
+    trackingCode: "HTL-DEMO-004",
+    customerName: "Risk review customer",
+    customerPhone: "07XXX XXX444",
+    requestType: "manual_review",
+    pickupLocation: "Shoreditch",
+    dropoffLocation: "E1",
+    postcode: "E1",
+    itemList: "Contains blocked item in note",
+    preferredTimeWindow: "After 19:00",
+    customerNotes: "This demo item should be rejected.",
+    riskLevel: "high",
+    status: "rejected",
+    runnerName: null,
+    createdAt: "2026-07-12T06:45:00.000Z",
+    updatedAt: "2026-07-12T06:55:00.000Z"
+  }
+];
